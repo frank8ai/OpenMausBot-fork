@@ -125,7 +125,7 @@ jobs:
 
       - name: Run AER Verify Acceptance Gate
         id: aer_acceptance
-        uses: frank8ai/aer-verify-action@v0.2.2-rc.2
+        uses: frank8ai/aer-verify-action@cb5ae5a5bdec2edf1543a54fd73b9bc2dda2f1e9 # v0.2.5
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_TOKEN: ${{ github.token }}
